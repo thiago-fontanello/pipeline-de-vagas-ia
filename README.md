@@ -32,7 +32,7 @@ Os dois primeiros são problemas diferentes: um se resolve com código, o outro 
 
 ## A solução
 
-Fiz como em qualquer produto: entendi a necessidade, defini os *jobs to be done*, prototipei (uma planilha e o desenho da tela), validei e escalei.
+Fiz como em qualquer produto: entendi a necessidade, defini os *jobs to be done*, prototipei (uma planilha e o desenho da tela), validei e passei a usar todo dia.
 
 O LinkedIn não permite automatizar a leitura direto nele: os termos de uso proíbem robôs, e o site bloqueia acessos automáticos. Por isso a fonte são os e-mails de alerta que eu mesmo recebo. O código não acessa páginas de vaga nem faz scraping.
 
