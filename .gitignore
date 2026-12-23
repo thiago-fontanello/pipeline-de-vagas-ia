@@ -1,0 +1,19 @@
+# Segredos: nunca versionar
+.clasprc.json
+.clasp.json
+.env
+.env.*
+
+# Lista pessoal da auditoria (nomes reais que não podem aparecer na demonstração)
+demo/auditoria-local.txt
+
+# Dependências e logs
+node_modules/
+*.log
+
+# Página de demonstração montada por demo/montar.js (a cópia publicada fica em docs/index.html)
+demo/dist/
+
+# Exportações e dados reais
+*.csv
+exportacao*/

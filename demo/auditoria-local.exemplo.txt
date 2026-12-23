@@ -1,0 +1,8 @@
+# Modelo da lista local da auditoria. Copie para demo/auditoria-local.txt (ignorado pelo git) e preencha.
+# Uma linha por termo, no formato tipo|termo. Linhas que começam com # são ignoradas.
+#   marca    = marca conhecida que não pode aparecer nos dados fictícios
+#   empresa  = empresa real que você acompanha e que não pode aparecer
+#   pessoal  = seu nome, sobrenome, ex-empregador, endereço, qualquer coisa que identifique você
+marca|exemplo de marca real
+empresa|exemplo de empresa real
+pessoal|exemplo de nome ou sobrenome
